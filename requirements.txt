@@ -1,0 +1,9 @@
+torch
+git+https://github.com/openai/CLIP.git
+opencv-python
+numpy
+matplotlib
+scikit-learn
+Pillow
+flask
+werkzeug

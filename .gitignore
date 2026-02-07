@@ -1,0 +1,4 @@
+*.mp4
+/uploads/
+/static/
+__pycache__/
