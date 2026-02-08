@@ -165,7 +165,7 @@ class VideoWorldModel:
 
 
 def main():
-    wm = VideoWorldModel("cooking_video.mp4")
+    wm = VideoWorldModel("uploads/big_bang_theory.mp4")
     wm.build(fps=1, train_transitions=True)
     
     print("\n=== Query: Find 'chopping vegetables' ===")
